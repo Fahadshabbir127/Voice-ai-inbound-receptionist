@@ -1,7 +1,5 @@
 # 🎙️ Voice AI Inbound Receptionist
 
-**Project 9 of 20 — BrainTech AI Automation Portfolio**
-
 An autonomous voice AI receptionist that answers inbound phone calls, collects appointment details from callers in natural conversation, checks real-time calendar availability, books appointments automatically when possible, and alerts the team for manual follow-up when a slot is unavailable.
 
 ---
